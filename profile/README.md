@@ -24,6 +24,10 @@ Sign up at [app.arche.fi](https://app.arche.fi/sign-up) for a Free key: any 25 c
 
 Paid plans cover the full corpus; see [pricing](https://arche.fi/pricing?utm_source=github&utm_medium=org-profile).
 
+## Repositories
+
+- [arche-mcp](https://github.com/arche-mcp-api/arche-mcp): configurations for connecting Claude, Cursor, VS Code and other MCP clients to Arche, with examples.
+
 ## Links
 
 [arche.fi](https://arche.fi?utm_source=github&utm_medium=org-profile) · [Docs](https://docs.arche.fi) · [Blog](https://arche.fi/blog?utm_source=github&utm_medium=org-profile) · [Newsletter](https://newsletter.arche.fi) · [Contact](https://arche.fi/contact?utm_source=github&utm_medium=org-profile)
