@@ -1,4 +1,4 @@
-<a href="https://arche.fi?utm_source=github&utm_medium=org-profile"><img src="https://raw.githubusercontent.com/arche-mcp-api/.github/main/arche-banner.png" alt="Arche: SEC fundamentals your AI can cite and prove" width="100%"></a>
+<a href="https://arche.fi?utm_source=github&utm_medium=org-profile"><img src="https://raw.githubusercontent.com/arche-mcp-api/.github/profile/arche-banner.png" alt="Arche: SEC fundamentals your AI can cite and prove" width="100%"></a>
 
 Arche is a read MCP server and API for point-in-time financial statements built from SEC EDGAR filings: income statements, balance sheets and cash flow statements for 17,000+ filers since 2009, 8,000+ currently reporting. Query any date and get the figures as they stood then. Operated by Protos Systems.
 
